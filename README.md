@@ -122,6 +122,24 @@ It exposes `search_runbooks(query, k)`, `summarize_logs(path)` and a
 same thing over Streamable HTTP on port 8001 (localhost only by default, since it has
 no auth).
 
+## Deploy a free live demo
+
+The app runs on Render's free plan with Neon's free Postgres, at no cost. Neon has
+pgvector, and Render's own free Postgres is deleted after 30 days, so the database
+lives on Neon.
+
+1. In Neon, create a project in AWS Singapore (`ap-southeast-1`) and copy its
+   connection string. It looks like
+   `postgresql://user:password@ep-....neon.tech/neondb?sslmode=require`.
+2. In Render, choose **New > Blueprint**, pick this repository and paste the
+   connection string as `DATABASE_URL`. `render.yaml` sets up the rest.
+3. On the first start the app runs the migrations (which create the `vector`
+   extension), loads the runbooks and serves on Render's port.
+
+The app takes a plain `postgres://` or `postgresql://` URL and adds the psycopg
+driver itself. On the free plan the service sleeps after 15 minutes without
+traffic, and the next visit takes about a minute to wake it.
+
 ## Schema
 
 ```

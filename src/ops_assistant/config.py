@@ -1,6 +1,7 @@
 from functools import lru_cache
 from pathlib import Path
 
+from pydantic import field_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
@@ -10,6 +11,20 @@ class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_file=".env", extra="ignore")
 
     database_url: str = "postgresql+psycopg://ops:ops@localhost:5432/ops"
+
+    @field_validator("database_url")
+    @classmethod
+    def use_psycopg_driver(cls, url: str) -> str:
+        """Accept the plain URL that Neon, Render or Heroku hand out.
+
+        Hosts give "postgres://..." or "postgresql://...", which SQLAlchemy would
+        open with psycopg2. This app ships psycopg 3, so name that driver.
+        Query options such as ?sslmode=require pass through unchanged.
+        """
+        for prefix in ("postgres://", "postgresql://"):
+            if url.startswith(prefix):
+                return "postgresql+psycopg://" + url[len(prefix):]
+        return url
 
     embedding_provider: str = "hashing"  # "hashing" or "openai"
     embedding_dim: int = 384

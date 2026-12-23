@@ -1,0 +1,15 @@
+# Render Blueprint for a free live demo: one web service built from the Dockerfile.
+# The database is Neon's free Postgres (pgvector included), because Render's free
+# Postgres is deleted after 30 days. Paste Neon's connection string when Render asks.
+services:
+  - type: web
+    name: ops-assistant
+    runtime: docker
+    plan: free
+    region: singapore
+    healthCheckPath: /health
+    envVars:
+      - key: DATABASE_URL
+        sync: false # Neon connection string, e.g. postgresql://...neon.tech/ops?sslmode=require
+      - key: LLM_PROVIDER
+        value: offline # no API key needed; set to openai and add OPENAI_API_KEY to use a real model

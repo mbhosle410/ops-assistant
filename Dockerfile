@@ -22,4 +22,5 @@ EXPOSE 8000
 HEALTHCHECK --interval=10s --timeout=3s --retries=5 \
   CMD python -c "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"
 # Apply migrations, load the runbooks (skips unchanged files), then serve.
-CMD ["sh", "-c", "alembic upgrade head && python -m ops_assistant.ingest && uvicorn ops_assistant.api:app --host 0.0.0.0 --port 8000"]
+# Hosts such as Render set PORT; locally it is 8000.
+CMD ["sh", "-c", "alembic upgrade head && python -m ops_assistant.ingest && uvicorn ops_assistant.api:app --host 0.0.0.0 --port ${PORT:-8000}"]
