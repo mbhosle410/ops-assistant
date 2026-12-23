@@ -1,0 +1,36 @@
+[project]
+name = "ops-assistant"
+version = "0.1.0"
+description = "An on-call assistant: RAG over runbooks in PostgreSQL (pgvector), a log summary tool, an MCP server and a FastAPI API."
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.30",
+    "sqlalchemy>=2.0",
+    "psycopg[binary]>=3.2",
+    "pgvector>=0.3",
+    "alembic>=1.13",
+    "pydantic-settings>=2.4",
+    "mcp>=2.4,<3",
+]
+
+[project.optional-dependencies]
+# Only needed if you point the assistant at a real model (OpenAI, or Ollama locally).
+llm = ["openai>=1.40"]
+dev = ["pytest>=8", "httpx>=0.27", "testcontainers[postgres]>=4.8", "ruff>=0.6"]
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]

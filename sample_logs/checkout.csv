@@ -1,0 +1,401 @@
+timestamp,level,service,message
+2026-12-01T14:00:00,INFO,checkout-api,order created
+2026-12-01T14:00:09,INFO,checkout-api,request completed
+2026-12-01T14:00:18,INFO,checkout-api,cache hit
+2026-12-01T14:00:27,WARN,cart-api,retrying downstream call
+2026-12-01T14:00:36,WARN,checkout-api,retrying downstream call
+2026-12-01T14:00:45,WARN,web-ssr,slow request over 1s
+2026-12-01T14:00:54,INFO,web-ssr,request completed
+2026-12-01T14:01:03,INFO,cart-api,request completed
+2026-12-01T14:01:12,INFO,checkout-api,cache hit
+2026-12-01T14:01:21,INFO,checkout-api,request completed
+2026-12-01T14:01:30,INFO,web-ssr,cache hit
+2026-12-01T14:01:39,WARN,web-ssr,slow request over 1s
+2026-12-01T14:01:48,INFO,web-ssr,request completed
+2026-12-01T14:01:57,INFO,web-ssr,cache hit
+2026-12-01T14:02:06,INFO,web-ssr,order created
+2026-12-01T14:02:15,INFO,cart-api,order created
+2026-12-01T14:02:24,INFO,checkout-api,cache hit
+2026-12-01T14:02:33,INFO,checkout-api,request completed
+2026-12-01T14:02:42,INFO,web-ssr,order created
+2026-12-01T14:02:51,INFO,web-ssr,order created
+2026-12-01T14:03:00,INFO,checkout-api,request completed
+2026-12-01T14:03:09,INFO,checkout-api,user session refreshed
+2026-12-01T14:03:18,INFO,cart-api,order created
+2026-12-01T14:03:27,WARN,web-ssr,slow request over 1s
+2026-12-01T14:03:36,INFO,web-ssr,user session refreshed
+2026-12-01T14:03:45,INFO,cart-api,order created
+2026-12-01T14:03:54,INFO,cart-api,request completed
+2026-12-01T14:04:03,INFO,cart-api,order created
+2026-12-01T14:04:12,INFO,checkout-api,request completed
+2026-12-01T14:04:21,INFO,cart-api,order created
+2026-12-01T14:04:30,INFO,cart-api,user session refreshed
+2026-12-01T14:04:39,ERROR,cart-api,upstream returned 502
+2026-12-01T14:04:48,INFO,web-ssr,request completed
+2026-12-01T14:04:57,INFO,checkout-api,user session refreshed
+2026-12-01T14:05:06,INFO,checkout-api,order created
+2026-12-01T14:05:15,INFO,cart-api,request completed
+2026-12-01T14:05:24,INFO,cart-api,user session refreshed
+2026-12-01T14:05:33,INFO,cart-api,user session refreshed
+2026-12-01T14:05:42,INFO,cart-api,order created
+2026-12-01T14:05:51,INFO,checkout-api,request completed
+2026-12-01T14:06:00,INFO,checkout-api,cache hit
+2026-12-01T14:06:09,ERROR,web-ssr,upstream returned 502
+2026-12-01T14:06:18,INFO,cart-api,request completed
+2026-12-01T14:06:27,INFO,web-ssr,user session refreshed
+2026-12-01T14:06:36,INFO,cart-api,cache hit
+2026-12-01T14:06:45,INFO,web-ssr,request completed
+2026-12-01T14:06:54,INFO,web-ssr,order created
+2026-12-01T14:07:03,INFO,cart-api,request completed
+2026-12-01T14:07:12,INFO,cart-api,request completed
+2026-12-01T14:07:21,INFO,checkout-api,order created
+2026-12-01T14:07:30,INFO,cart-api,request completed
+2026-12-01T14:07:39,WARN,web-ssr,slow request over 1s
+2026-12-01T14:07:48,INFO,cart-api,request completed
+2026-12-01T14:07:57,WARN,checkout-api,retrying downstream call
+2026-12-01T14:08:06,INFO,cart-api,user session refreshed
+2026-12-01T14:08:15,INFO,cart-api,request completed
+2026-12-01T14:08:24,WARN,cart-api,retrying downstream call
+2026-12-01T14:08:33,INFO,cart-api,request completed
+2026-12-01T14:08:42,INFO,web-ssr,user session refreshed
+2026-12-01T14:08:51,INFO,cart-api,cache hit
+2026-12-01T14:09:00,INFO,checkout-api,user session refreshed
+2026-12-01T14:09:09,INFO,web-ssr,request completed
+2026-12-01T14:09:18,INFO,cart-api,request completed
+2026-12-01T14:09:27,INFO,cart-api,user session refreshed
+2026-12-01T14:09:36,INFO,cart-api,cache hit
+2026-12-01T14:09:45,INFO,web-ssr,user session refreshed
+2026-12-01T14:09:54,INFO,web-ssr,cache hit
+2026-12-01T14:10:03,INFO,cart-api,cache hit
+2026-12-01T14:10:12,INFO,cart-api,user session refreshed
+2026-12-01T14:10:21,INFO,checkout-api,user session refreshed
+2026-12-01T14:10:30,INFO,checkout-api,user session refreshed
+2026-12-01T14:10:39,INFO,web-ssr,user session refreshed
+2026-12-01T14:10:48,INFO,cart-api,request completed
+2026-12-01T14:10:57,INFO,checkout-api,order created
+2026-12-01T14:11:06,INFO,checkout-api,order created
+2026-12-01T14:11:15,INFO,web-ssr,request completed
+2026-12-01T14:11:24,INFO,web-ssr,user session refreshed
+2026-12-01T14:11:33,INFO,checkout-api,request completed
+2026-12-01T14:11:42,INFO,web-ssr,cache hit
+2026-12-01T14:11:51,INFO,checkout-api,order created
+2026-12-01T14:12:00,INFO,cart-api,request completed
+2026-12-01T14:12:09,INFO,web-ssr,order created
+2026-12-01T14:12:18,INFO,web-ssr,request completed
+2026-12-01T14:12:27,INFO,checkout-api,cache hit
+2026-12-01T14:12:36,ERROR,web-ssr,upstream returned 502
+2026-12-01T14:12:45,INFO,web-ssr,cache hit
+2026-12-01T14:12:54,INFO,web-ssr,order created
+2026-12-01T14:13:03,INFO,cart-api,cache hit
+2026-12-01T14:13:12,INFO,checkout-api,request completed
+2026-12-01T14:13:21,ERROR,web-ssr,upstream returned 502
+2026-12-01T14:13:30,INFO,web-ssr,cache hit
+2026-12-01T14:13:39,INFO,checkout-api,cache hit
+2026-12-01T14:13:48,ERROR,checkout-api,upstream returned 502
+2026-12-01T14:13:57,INFO,checkout-api,user session refreshed
+2026-12-01T14:14:06,INFO,cart-api,cache hit
+2026-12-01T14:14:15,WARN,web-ssr,retrying downstream call
+2026-12-01T14:14:24,INFO,web-ssr,order created
+2026-12-01T14:14:33,INFO,web-ssr,cache hit
+2026-12-01T14:14:42,INFO,web-ssr,request completed
+2026-12-01T14:14:51,INFO,checkout-api,request completed
+2026-12-01T14:15:00,INFO,checkout-api,cache hit
+2026-12-01T14:15:09,INFO,web-ssr,request completed
+2026-12-01T14:15:18,INFO,cart-api,order created
+2026-12-01T14:15:27,INFO,checkout-api,request completed
+2026-12-01T14:15:36,INFO,cart-api,request completed
+2026-12-01T14:15:45,INFO,web-ssr,order created
+2026-12-01T14:15:54,INFO,checkout-api,order created
+2026-12-01T14:16:03,INFO,web-ssr,cache hit
+2026-12-01T14:16:12,INFO,cart-api,order created
+2026-12-01T14:16:21,INFO,checkout-api,user session refreshed
+2026-12-01T14:16:30,INFO,checkout-api,order created
+2026-12-01T14:16:39,INFO,checkout-api,order created
+2026-12-01T14:16:48,INFO,checkout-api,cache hit
+2026-12-01T14:16:57,INFO,checkout-api,user session refreshed
+2026-12-01T14:17:06,INFO,checkout-api,user session refreshed
+2026-12-01T14:17:15,INFO,checkout-api,order created
+2026-12-01T14:17:24,INFO,checkout-api,order created
+2026-12-01T14:17:33,INFO,checkout-api,cache hit
+2026-12-01T14:17:42,INFO,cart-api,order created
+2026-12-01T14:17:51,INFO,checkout-api,user session refreshed
+2026-12-01T14:18:00,INFO,web-ssr,user session refreshed
+2026-12-01T14:18:09,ERROR,web-ssr,upstream returned 502
+2026-12-01T14:18:18,INFO,web-ssr,request completed
+2026-12-01T14:18:27,INFO,web-ssr,user session refreshed
+2026-12-01T14:18:36,INFO,checkout-api,request completed
+2026-12-01T14:18:45,INFO,checkout-api,request completed
+2026-12-01T14:18:54,WARN,cart-api,slow request over 1s
+2026-12-01T14:19:03,INFO,checkout-api,user session refreshed
+2026-12-01T14:19:12,INFO,cart-api,user session refreshed
+2026-12-01T14:19:21,INFO,web-ssr,order created
+2026-12-01T14:19:30,INFO,checkout-api,user session refreshed
+2026-12-01T14:19:39,WARN,web-ssr,slow request over 1s
+2026-12-01T14:19:48,INFO,checkout-api,user session refreshed
+2026-12-01T14:19:57,INFO,web-ssr,request completed
+2026-12-01T14:20:06,INFO,checkout-api,cache hit
+2026-12-01T14:20:15,WARN,checkout-api,retrying downstream call
+2026-12-01T14:20:24,ERROR,web-ssr,upstream returned 502
+2026-12-01T14:20:33,INFO,cart-api,cache hit
+2026-12-01T14:20:42,WARN,web-ssr,slow request over 1s
+2026-12-01T14:20:51,INFO,checkout-api,user session refreshed
+2026-12-01T14:21:00,WARN,checkout-api,retrying downstream call
+2026-12-01T14:21:09,INFO,web-ssr,cache hit
+2026-12-01T14:21:18,INFO,web-ssr,cache hit
+2026-12-01T14:21:27,INFO,checkout-api,user session refreshed
+2026-12-01T14:21:36,WARN,checkout-api,slow request over 1s
+2026-12-01T14:21:45,INFO,checkout-api,order created
+2026-12-01T14:21:54,WARN,web-ssr,retrying downstream call
+2026-12-01T14:22:03,INFO,web-ssr,order created
+2026-12-01T14:22:12,INFO,cart-api,cache hit
+2026-12-01T14:22:21,INFO,cart-api,cache hit
+2026-12-01T14:22:30,INFO,web-ssr,cache hit
+2026-12-01T14:22:39,ERROR,checkout-api,MongoServerSelectionError: connection timed out
+2026-12-01T14:22:48,ERROR,checkout-api,MongoServerSelectionError: connection timed out
+2026-12-01T14:22:57,ERROR,checkout-api,MongoServerSelectionError: connection timed out
+2026-12-01T14:23:06,ERROR,checkout-api,MongoServerSelectionError: connection timed out
+2026-12-01T14:23:15,ERROR,checkout-api,MongoServerSelectionError: connection timed out
+2026-12-01T14:23:24,INFO,cart-api,order created
+2026-12-01T14:23:33,ERROR,checkout-api,MongoServerSelectionError: connection timed out
+2026-12-01T14:23:42,ERROR,checkout-api,MongoServerSelectionError: connection timed out
+2026-12-01T14:23:51,INFO,web-ssr,user session refreshed
+2026-12-01T14:24:00,INFO,web-ssr,user session refreshed
+2026-12-01T14:24:09,ERROR,checkout-api,MongoServerSelectionError: connection timed out
+2026-12-01T14:24:18,ERROR,checkout-api,MongoServerSelectionError: connection timed out
+2026-12-01T14:24:27,ERROR,checkout-api,MongoServerSelectionError: connection timed out
+2026-12-01T14:24:36,ERROR,checkout-api,MongoServerSelectionError: connection timed out
+2026-12-01T14:24:45,ERROR,checkout-api,MongoServerSelectionError: connection timed out
+2026-12-01T14:24:54,ERROR,checkout-api,MongoServerSelectionError: connection timed out
+2026-12-01T14:25:03,INFO,cart-api,cache hit
+2026-12-01T14:25:12,ERROR,checkout-api,MongoServerSelectionError: connection timed out
+2026-12-01T14:25:21,INFO,checkout-api,user session refreshed
+2026-12-01T14:25:30,ERROR,checkout-api,MongoServerSelectionError: connection timed out
+2026-12-01T14:25:39,ERROR,checkout-api,MongoServerSelectionError: connection timed out
+2026-12-01T14:25:48,ERROR,checkout-api,MongoServerSelectionError: connection timed out
+2026-12-01T14:25:57,ERROR,checkout-api,MongoServerSelectionError: connection timed out
+2026-12-01T14:26:06,INFO,checkout-api,request completed
+2026-12-01T14:26:15,ERROR,checkout-api,MongoServerSelectionError: connection timed out
+2026-12-01T14:26:24,INFO,checkout-api,order created
+2026-12-01T14:26:33,INFO,cart-api,request completed
+2026-12-01T14:26:42,ERROR,checkout-api,MongoServerSelectionError: connection timed out
+2026-12-01T14:26:51,INFO,checkout-api,cache hit
+2026-12-01T14:27:00,INFO,web-ssr,order created
+2026-12-01T14:27:09,INFO,web-ssr,order created
+2026-12-01T14:27:18,ERROR,checkout-api,MongoServerSelectionError: connection timed out
+2026-12-01T14:27:27,INFO,web-ssr,cache hit
+2026-12-01T14:27:36,ERROR,checkout-api,MongoServerSelectionError: connection timed out
+2026-12-01T14:27:45,INFO,web-ssr,order created
+2026-12-01T14:27:54,INFO,web-ssr,cache hit
+2026-12-01T14:28:03,INFO,web-ssr,request completed
+2026-12-01T14:28:12,INFO,web-ssr,cache hit
+2026-12-01T14:28:21,ERROR,checkout-api,MongoServerSelectionError: connection timed out
+2026-12-01T14:28:30,ERROR,checkout-api,MongoServerSelectionError: connection timed out
+2026-12-01T14:28:39,INFO,checkout-api,order created
+2026-12-01T14:28:48,INFO,web-ssr,request completed
+2026-12-01T14:28:57,INFO,web-ssr,cache hit
+2026-12-01T14:29:06,INFO,checkout-api,order created
+2026-12-01T14:29:15,INFO,web-ssr,request completed
+2026-12-01T14:29:24,INFO,checkout-api,order created
+2026-12-01T14:29:33,ERROR,checkout-api,MongoServerSelectionError: connection timed out
+2026-12-01T14:29:42,ERROR,checkout-api,MongoServerSelectionError: connection timed out
+2026-12-01T14:29:51,ERROR,checkout-api,MongoServerSelectionError: connection timed out
+2026-12-01T14:30:00,INFO,checkout-api,cache hit
+2026-12-01T14:30:09,INFO,cart-api,order created
+2026-12-01T14:30:18,INFO,checkout-api,order created
+2026-12-01T14:30:27,INFO,cart-api,request completed
+2026-12-01T14:30:36,INFO,web-ssr,cache hit
+2026-12-01T14:30:45,ERROR,checkout-api,MongoServerSelectionError: connection timed out
+2026-12-01T14:30:54,ERROR,checkout-api,MongoServerSelectionError: connection timed out
+2026-12-01T14:31:03,ERROR,checkout-api,MongoServerSelectionError: connection timed out
+2026-12-01T14:31:12,INFO,cart-api,cache hit
+2026-12-01T14:31:21,ERROR,checkout-api,MongoServerSelectionError: connection timed out
+2026-12-01T14:31:30,ERROR,checkout-api,MongoServerSelectionError: connection timed out
+2026-12-01T14:31:39,ERROR,checkout-api,MongoServerSelectionError: connection timed out
+2026-12-01T14:31:48,INFO,web-ssr,cache hit
+2026-12-01T14:31:57,INFO,cart-api,user session refreshed
+2026-12-01T14:32:06,INFO,cart-api,request completed
+2026-12-01T14:32:15,INFO,web-ssr,cache hit
+2026-12-01T14:32:24,ERROR,checkout-api,MongoServerSelectionError: connection timed out
+2026-12-01T14:32:33,ERROR,checkout-api,MongoServerSelectionError: connection timed out
+2026-12-01T14:32:42,INFO,cart-api,order created
+2026-12-01T14:32:51,ERROR,checkout-api,MongoServerSelectionError: connection timed out
+2026-12-01T14:33:00,INFO,cart-api,user session refreshed
+2026-12-01T14:33:09,INFO,checkout-api,request completed
+2026-12-01T14:33:18,INFO,checkout-api,user session refreshed
+2026-12-01T14:33:27,INFO,checkout-api,user session refreshed
+2026-12-01T14:33:36,INFO,web-ssr,user session refreshed
+2026-12-01T14:33:45,INFO,cart-api,order created
+2026-12-01T14:33:54,ERROR,checkout-api,upstream returned 502
+2026-12-01T14:34:03,INFO,web-ssr,order created
+2026-12-01T14:34:12,INFO,web-ssr,cache hit
+2026-12-01T14:34:21,INFO,cart-api,user session refreshed
+2026-12-01T14:34:30,INFO,cart-api,request completed
+2026-12-01T14:34:39,INFO,cart-api,order created
+2026-12-01T14:34:48,INFO,checkout-api,request completed
+2026-12-01T14:34:57,INFO,cart-api,user session refreshed
+2026-12-01T14:35:06,INFO,cart-api,order created
+2026-12-01T14:35:15,INFO,web-ssr,request completed
+2026-12-01T14:35:24,INFO,cart-api,user session refreshed
+2026-12-01T14:35:33,INFO,cart-api,request completed
+2026-12-01T14:35:42,WARN,web-ssr,retrying downstream call
+2026-12-01T14:35:51,INFO,checkout-api,cache hit
+2026-12-01T14:36:00,INFO,cart-api,user session refreshed
+2026-12-01T14:36:09,INFO,cart-api,order created
+2026-12-01T14:36:18,INFO,web-ssr,order created
+2026-12-01T14:36:27,INFO,web-ssr,cache hit
+2026-12-01T14:36:36,INFO,checkout-api,order created
+2026-12-01T14:36:45,INFO,checkout-api,user session refreshed
+2026-12-01T14:36:54,INFO,web-ssr,cache hit
+2026-12-01T14:37:03,INFO,cart-api,user session refreshed
+2026-12-01T14:37:12,INFO,cart-api,user session refreshed
+2026-12-01T14:37:21,INFO,checkout-api,user session refreshed
+2026-12-01T14:37:30,INFO,web-ssr,order created
+2026-12-01T14:37:39,WARN,web-ssr,slow request over 1s
+2026-12-01T14:37:48,WARN,web-ssr,retrying downstream call
+2026-12-01T14:37:57,INFO,cart-api,user session refreshed
+2026-12-01T14:38:06,INFO,cart-api,order created
+2026-12-01T14:38:15,INFO,checkout-api,cache hit
+2026-12-01T14:38:24,WARN,cart-api,slow request over 1s
+2026-12-01T14:38:33,INFO,cart-api,user session refreshed
+2026-12-01T14:38:42,INFO,checkout-api,request completed
+2026-12-01T14:38:51,INFO,cart-api,order created
+2026-12-01T14:39:00,INFO,web-ssr,cache hit
+2026-12-01T14:39:09,INFO,cart-api,request completed
+2026-12-01T14:39:18,INFO,web-ssr,user session refreshed
+2026-12-01T14:39:27,INFO,web-ssr,cache hit
+2026-12-01T14:39:36,WARN,checkout-api,retrying downstream call
+2026-12-01T14:39:45,INFO,cart-api,order created
+2026-12-01T14:39:54,INFO,checkout-api,cache hit
+2026-12-01T14:40:03,WARN,web-ssr,retrying downstream call
+2026-12-01T14:40:12,INFO,cart-api,request completed
+2026-12-01T14:40:21,WARN,web-ssr,retrying downstream call
+2026-12-01T14:40:30,INFO,checkout-api,request completed
+2026-12-01T14:40:39,INFO,checkout-api,request completed
+2026-12-01T14:40:48,INFO,web-ssr,order created
+2026-12-01T14:40:57,WARN,checkout-api,slow request over 1s
+2026-12-01T14:41:06,INFO,checkout-api,request completed
+2026-12-01T14:41:15,INFO,cart-api,cache hit
+2026-12-01T14:41:24,INFO,web-ssr,order created
+2026-12-01T14:41:33,INFO,checkout-api,request completed
+2026-12-01T14:41:42,WARN,web-ssr,slow request over 1s
+2026-12-01T14:41:51,INFO,checkout-api,request completed
+2026-12-01T14:42:00,ERROR,cart-api,upstream returned 502
+2026-12-01T14:42:09,INFO,cart-api,user session refreshed
+2026-12-01T14:42:18,INFO,checkout-api,order created
+2026-12-01T14:42:27,INFO,web-ssr,cache hit
+2026-12-01T14:42:36,ERROR,cart-api,upstream returned 502
+2026-12-01T14:42:45,INFO,cart-api,request completed
+2026-12-01T14:42:54,ERROR,cart-api,upstream returned 502
+2026-12-01T14:43:03,INFO,web-ssr,order created
+2026-12-01T14:43:12,WARN,checkout-api,retrying downstream call
+2026-12-01T14:43:21,INFO,checkout-api,order created
+2026-12-01T14:43:30,WARN,cart-api,retrying downstream call
+2026-12-01T14:43:39,INFO,cart-api,cache hit
+2026-12-01T14:43:48,ERROR,cart-api,upstream returned 502
+2026-12-01T14:43:57,INFO,web-ssr,request completed
+2026-12-01T14:44:06,INFO,checkout-api,user session refreshed
+2026-12-01T14:44:15,INFO,checkout-api,cache hit
+2026-12-01T14:44:24,INFO,cart-api,user session refreshed
+2026-12-01T14:44:33,WARN,web-ssr,retrying downstream call
+2026-12-01T14:44:42,INFO,checkout-api,order created
+2026-12-01T14:44:51,INFO,web-ssr,request completed
+2026-12-01T14:45:00,INFO,checkout-api,order created
+2026-12-01T14:45:09,WARN,checkout-api,slow request over 1s
+2026-12-01T14:45:18,INFO,web-ssr,request completed
+2026-12-01T14:45:27,INFO,cart-api,user session refreshed
+2026-12-01T14:45:36,INFO,checkout-api,cache hit
+2026-12-01T14:45:45,INFO,checkout-api,order created
+2026-12-01T14:45:54,WARN,web-ssr,retrying downstream call
+2026-12-01T14:46:03,INFO,cart-api,order created
+2026-12-01T14:46:12,INFO,checkout-api,request completed
+2026-12-01T14:46:21,INFO,cart-api,order created
+2026-12-01T14:46:30,INFO,checkout-api,cache hit
+2026-12-01T14:46:39,INFO,cart-api,order created
+2026-12-01T14:46:48,WARN,web-ssr,retrying downstream call
+2026-12-01T14:46:57,INFO,web-ssr,order created
+2026-12-01T14:47:06,INFO,cart-api,order created
+2026-12-01T14:47:15,WARN,cart-api,slow request over 1s
+2026-12-01T14:47:24,INFO,cart-api,request completed
+2026-12-01T14:47:33,INFO,cart-api,request completed
+2026-12-01T14:47:42,INFO,checkout-api,user session refreshed
+2026-12-01T14:47:51,INFO,checkout-api,user session refreshed
+2026-12-01T14:48:00,INFO,cart-api,request completed
+2026-12-01T14:48:09,INFO,web-ssr,user session refreshed
+2026-12-01T14:48:18,INFO,cart-api,request completed
+2026-12-01T14:48:27,INFO,web-ssr,request completed
+2026-12-01T14:48:36,ERROR,checkout-api,upstream returned 502
+2026-12-01T14:48:45,WARN,web-ssr,retrying downstream call
+2026-12-01T14:48:54,INFO,cart-api,user session refreshed
+2026-12-01T14:49:03,INFO,cart-api,cache hit
+2026-12-01T14:49:12,INFO,checkout-api,request completed
+2026-12-01T14:49:21,INFO,web-ssr,user session refreshed
+2026-12-01T14:49:30,INFO,checkout-api,cache hit
+2026-12-01T14:49:39,INFO,cart-api,order created
+2026-12-01T14:49:48,INFO,web-ssr,request completed
+2026-12-01T14:49:57,INFO,cart-api,cache hit
+2026-12-01T14:50:06,INFO,checkout-api,request completed
+2026-12-01T14:50:15,INFO,web-ssr,user session refreshed
+2026-12-01T14:50:24,INFO,cart-api,request completed
+2026-12-01T14:50:33,INFO,cart-api,request completed
+2026-12-01T14:50:42,INFO,cart-api,order created
+2026-12-01T14:50:51,INFO,cart-api,cache hit
+2026-12-01T14:51:00,INFO,cart-api,order created
+2026-12-01T14:51:09,INFO,web-ssr,cache hit
+2026-12-01T14:51:18,INFO,web-ssr,request completed
+2026-12-01T14:51:27,INFO,cart-api,user session refreshed
+2026-12-01T14:51:36,INFO,cart-api,user session refreshed
+2026-12-01T14:51:45,INFO,cart-api,cache hit
+2026-12-01T14:51:54,INFO,checkout-api,cache hit
+2026-12-01T14:52:03,INFO,cart-api,cache hit
+2026-12-01T14:52:12,INFO,cart-api,user session refreshed
+2026-12-01T14:52:21,INFO,web-ssr,cache hit
+2026-12-01T14:52:30,INFO,checkout-api,order created
+2026-12-01T14:52:39,INFO,checkout-api,request completed
+2026-12-01T14:52:48,INFO,checkout-api,order created
+2026-12-01T14:52:57,INFO,checkout-api,user session refreshed
+2026-12-01T14:53:06,INFO,checkout-api,cache hit
+2026-12-01T14:53:15,INFO,web-ssr,cache hit
+2026-12-01T14:53:24,INFO,cart-api,cache hit
+2026-12-01T14:53:33,INFO,cart-api,request completed
+2026-12-01T14:53:42,WARN,web-ssr,retrying downstream call
+2026-12-01T14:53:51,INFO,cart-api,user session refreshed
+2026-12-01T14:54:00,INFO,checkout-api,user session refreshed
+2026-12-01T14:54:09,WARN,web-ssr,slow request over 1s
+2026-12-01T14:54:18,INFO,cart-api,order created
+2026-12-01T14:54:27,INFO,checkout-api,user session refreshed
+2026-12-01T14:54:36,WARN,checkout-api,retrying downstream call
+2026-12-01T14:54:45,INFO,checkout-api,order created
+2026-12-01T14:54:54,WARN,cart-api,slow request over 1s
+2026-12-01T14:55:03,INFO,checkout-api,cache hit
+2026-12-01T14:55:12,INFO,cart-api,order created
+2026-12-01T14:55:21,INFO,web-ssr,user session refreshed
+2026-12-01T14:55:30,INFO,checkout-api,user session refreshed
+2026-12-01T14:55:39,INFO,cart-api,order created
+2026-12-01T14:55:48,INFO,cart-api,cache hit
+2026-12-01T14:55:57,INFO,cart-api,cache hit
+2026-12-01T14:56:06,INFO,cart-api,cache hit
+2026-12-01T14:56:15,INFO,checkout-api,order created
+2026-12-01T14:56:24,INFO,cart-api,order created
+2026-12-01T14:56:33,INFO,checkout-api,request completed
+2026-12-01T14:56:42,WARN,checkout-api,retrying downstream call
+2026-12-01T14:56:51,WARN,web-ssr,retrying downstream call
+2026-12-01T14:57:00,INFO,checkout-api,cache hit
+2026-12-01T14:57:09,INFO,checkout-api,cache hit
+2026-12-01T14:57:18,INFO,checkout-api,order created
+2026-12-01T14:57:27,INFO,checkout-api,user session refreshed
+2026-12-01T14:57:36,INFO,checkout-api,order created
+2026-12-01T14:57:45,INFO,web-ssr,order created
+2026-12-01T14:57:54,WARN,web-ssr,slow request over 1s
+2026-12-01T14:58:03,INFO,checkout-api,order created
+2026-12-01T14:58:12,INFO,checkout-api,order created
+2026-12-01T14:58:21,INFO,checkout-api,request completed
+2026-12-01T14:58:30,INFO,web-ssr,cache hit
+2026-12-01T14:58:39,INFO,checkout-api,cache hit
+2026-12-01T14:58:48,INFO,web-ssr,cache hit
+2026-12-01T14:58:57,WARN,web-ssr,slow request over 1s
+2026-12-01T14:59:06,INFO,cart-api,request completed
+2026-12-01T14:59:15,INFO,cart-api,user session refreshed
+2026-12-01T14:59:24,INFO,cart-api,cache hit
+2026-12-01T14:59:33,INFO,web-ssr,user session refreshed
+2026-12-01T14:59:42,INFO,cart-api,cache hit
+2026-12-01T14:59:51,ERROR,web-ssr,upstream returned 502
