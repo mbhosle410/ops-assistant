@@ -1,5 +1,10 @@
 # Ops assistant
 
+**Live demo:** [ops-assistant-ifq6.onrender.com/docs](https://ops-assistant-ifq6.onrender.com/docs).
+Try `GET /runbooks` or `POST /ask` from the docs page. It uses the built-in offline
+planner, so it needs no API key. It's on a free plan, so the first visit after 15 idle minutes takes
+about a minute to wake it. [How it's deployed](#deploy-a-free-live-demo).
+
 An on-call helper. Ask it a question like "What went wrong in checkout.csv?" and it
 reads the log file, finds the most common error, searches the team's runbooks for
 that error and answers with the steps and the runbook it used.
